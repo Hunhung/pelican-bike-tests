@@ -11,9 +11,9 @@
 
 ## 怎么看动画
 
-GitHub 默认把 `.html` 当**源代码**显示，不会执行里面的动画。要看动画请点表格里的 **「▶ 看动画」** 链接（走在线预览）；「源码」链接才是原始文件。
+GitHub 默认把 `.html` 当**源代码**显示，不会执行里面的动画。要看动画请点表格里的 **「▶ 看动画」** 链接（走 GitHub Pages，点开即播）；「源码」链接才是原始文件。
 
-> 想换成官方稳定链接：在仓库 **Settings → Pages → Source 选 main → Save**，开启后把下面的 `htmlpreview.github.io/?https://github.com/...` 换成 `https://hunhung.github.io/pelican-bike-tests/<文件名>` 即可，点开即播。
+> 预览站已开启，直接点即播：<https://hunhung.github.io/pelican-bike-tests/>
 
 ## 横向对比表（18 条，按平台 / 模型横向比较）
 
@@ -25,24 +25,24 @@ GitHub 默认把 `.html` 当**源代码**显示，不会执行里面的动画。
 
 | # | 测试时间 | AI 平台 | 模型 / 档位 | 思考强度（推理 token） | 问题备注 | 看动画 / 源码 |
 |---|---|---|---|---|---|---|
-| 1 | 2026-11-15 23:29 | WorkBuddy · CLI | 均衡（GLM5.3，档位） | 132 | 轮子起飞，鹈鹕造型一般；腿和脚断连、车没有踏板；链条逻辑出错连在前轮；轮子飞到天上，自行车整体造型完全丢失，效果极差 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/test01_20261115-2330_balanced.html) · [源码](test01_20261115-2330_balanced.html) |
-| 2 | 2026-11-15 23:38 | 同济人工智能平台（API 接入） | DeepSeek-V4.1-Flash | 13,878 | 脚不在踏板上，踏板转动错误，膝盖逻辑错误 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/test02_20261115-2338_deepseek-v4.1-flash.html) · [源码](test02_20261115-2338_deepseek-v4.1-flash.html) |
-| 3 | 2026-11-15 23:40 | WorkBuddy · CLI | 快速（档位） | 24,023 | 效果出色，无明显逻辑错误 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/test03_20261115-2340_fast.html) · [源码](test03_20261115-2340_fast.html) |
-| 4 | 2026-11-15 23:40 | WorkBuddy · CLI（自带） | DeepSeek-V4.1-Flash | 19,717 | 无明显错误，屁股轻微离开板凳 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/test04_20261115-2340_deepseek-v4.1-flash.html) · [源码](test04_20261115-2340_deepseek-v4.1-flash.html) |
-| 5 | 2026-11-15 23:41 | WorkBuddy · CLI | Hy4 | 4,647 | 鹈鹕造型有点丑，踏板穿模 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/test05_20261115-2341_hy4.html) · [源码](test05_20261115-2341_hy4.html) |
-| 6 | 2026-11-15 23:45 | WorkBuddy · CLI | GLM-5.3-Flash | 87 | 鸟严重变形且身体部分分开，腿画错、脚和腿分开；地面运动反了，自行车结构错误，踏板运动不合逻辑，有一只脚粘在踏板上，效果极差 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/test06_20261115-2345_glm-5.3-flash.html) · [源码](test06_20261115-2345_glm-5.3-flash.html) |
-| 7 | 2026-11-16 00:01 | 同济人工智能平台（API 接入） | Qwen3.8-Flash-Next | 0（未回报） | 轮子转动错误且不在自行车上，踏板乱转；“鹈鹕”两个字都没写对；脚乱踩且不是骑车动作；自行车结构丢失，运动不连贯，效果极差 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/test07_20261116-0001_qwen3.8-flash-next.html) · [源码](test07_20261116-0001_qwen3.8-flash-next.html) |
-| 8 | 2026-11-16 00:06 | WorkBuddy · CLI | Hy3 | 6,171 | 脚和踏板穿模，图层关系不对 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/test08_20261116-0006_hy3.html) · [源码](test08_20261116-0006_hy3.html) |
-| 9 | 2026-11-16 00:16 | 同济人工智能平台（API 接入） | DeepSeek-V4.1-Flash | 24,424 | 脚穿模，地面运动方向错误 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/test10_20261116-0016_deepseek-v4.1-flash.html) · [源码](test10_20261116-0016_deepseek-v4.1-flash.html) |
-| 10 | 2026-11-16 10:58 | 未记录（下载副本） | 未记录 | 无法读取 | 地面运动方向不对 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/test11_20261116-1058_unknown.html) · [源码](test11_20261116-1058_unknown.html) |
-| 11 | 2026-11-19 18:50 | 豆包桌面端 Agent | DeepSeek-V4.1-Flash（用户补充） | 未记录 | 轮子内部不完整。鹈鹕没有手动作错误，脚穿模，踏板穿模围巾断掉了 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/p01-sunset-ik-20261119.html) · [源码](p01-sunset-ik-20261119.html) |
-| 12 | 2026-11-19 18:36 | 豆包桌面端 Agent | 豆包 2.1 Pro（用户补充） | 未记录 | 鹈鹕没有手动作错误，地面运动方向不对，鹈鹕嘴巴太大，踏板穿模，膝盖动作不够顺畅 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/p02-gear-ik-20261119.html) · [源码](p02-gear-ik-20261119.html) |
-| 13 | 2026-11-19 18:32 | 豆包桌面端 Agent | 豆包 2.1 Lite（用户补充） | 未记录 | 腿和身体严重分离，鹈鹕动作错误，踏板不完整。踏板和脚穿模。没有链条 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/p03-pedal-fix-20261119.html) · [源码](p03-pedal-fix-20261119.html) |
-| 14 | 2026-11-16 00:25 | 豆包桌面端 Agent | 未记录（豆包未披露） | 未记录 | 鹈鹕动作错误，踏板和脚转动错误。轮子速度太快。 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/p04-poster-raf-20261116.html) · [源码](p04-poster-raf-20261116.html) |
-| 15 | 2026-11-19 23:18 | WorkBuddy · CLI | Kimi-K3.1-Pro | 8,435 | 出色，无明显逻辑问题 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/p15-kimi-k3.1-pro-20261119.html) · [源码](p15-kimi-k3.1-pro-20261119.html) |
-| 16 | 2026-11-19 23:17 | WorkBuddy · CLI | Space-Bunny | 19,980 | 腿穿模，链条转动方向错误，踏板连接不完整，屁股没挨着椅子 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/p16-space-bunny-20261119.html) · [源码](p16-space-bunny-20261119.html) |
-| 17 | 2026-11-26 16:00 | ChatGPT · Work | GPT-6.2 Sol（中） | 未记录 | 腿穿模，图层错误，踏板穿模 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/p17-gpt-6.2-sol-medium-20261126.html) · [源码](p17-gpt-6.2-sol-medium-20261126.html) |
-| 18 | 2026-11-26 16:08 | ChatGPT · Work | GPT-6.2 Sol（高） | 未记录 | 踏板穿模 | [▶ 看动画](https://htmlpreview.github.io/?https://github.com/Hunhung/pelican-bike-tests/blob/main/p18-gpt-6.2-sol-high-20261126.html) · [源码](p18-gpt-6.2-sol-high-20261126.html) |
+| 1 | 2026-11-15 23:29 | WorkBuddy · CLI | 均衡（GLM5.3，档位） | 132 | 轮子起飞，鹈鹕造型一般；腿和脚断连、车没有踏板；链条逻辑出错连在前轮；轮子飞到天上，自行车整体造型完全丢失，效果极差 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/test01_20261115-2330_balanced.html) · [源码](test01_20261115-2330_balanced.html) |
+| 2 | 2026-11-15 23:38 | 同济人工智能平台（API 接入） | DeepSeek-V4.1-Flash | 13,878 | 脚不在踏板上，踏板转动错误，膝盖逻辑错误 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/test02_20261115-2338_deepseek-v4.1-flash.html) · [源码](test02_20261115-2338_deepseek-v4.1-flash.html) |
+| 3 | 2026-11-15 23:40 | WorkBuddy · CLI | 快速（档位） | 24,023 | 效果出色，无明显逻辑错误 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/test03_20261115-2340_fast.html) · [源码](test03_20261115-2340_fast.html) |
+| 4 | 2026-11-15 23:40 | WorkBuddy · CLI（自带） | DeepSeek-V4.1-Flash | 19,717 | 无明显错误，屁股轻微离开板凳 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/test04_20261115-2340_deepseek-v4.1-flash.html) · [源码](test04_20261115-2340_deepseek-v4.1-flash.html) |
+| 5 | 2026-11-15 23:41 | WorkBuddy · CLI | Hy4 | 4,647 | 鹈鹕造型有点丑，踏板穿模 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/test05_20261115-2341_hy4.html) · [源码](test05_20261115-2341_hy4.html) |
+| 6 | 2026-11-15 23:45 | WorkBuddy · CLI | GLM-5.3-Flash | 87 | 鸟严重变形且身体部分分开，腿画错、脚和腿分开；地面运动反了，自行车结构错误，踏板运动不合逻辑，有一只脚粘在踏板上，效果极差 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/test06_20261115-2345_glm-5.3-flash.html) · [源码](test06_20261115-2345_glm-5.3-flash.html) |
+| 7 | 2026-11-16 00:01 | 同济人工智能平台（API 接入） | Qwen3.8-Flash-Next | 0（未回报） | 轮子转动错误且不在自行车上，踏板乱转；“鹈鹕”两个字都没写对；脚乱踩且不是骑车动作；自行车结构丢失，运动不连贯，效果极差 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/test07_20261116-0001_qwen3.8-flash-next.html) · [源码](test07_20261116-0001_qwen3.8-flash-next.html) |
+| 8 | 2026-11-16 00:06 | WorkBuddy · CLI | Hy3 | 6,171 | 脚和踏板穿模，图层关系不对 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/test08_20261116-0006_hy3.html) · [源码](test08_20261116-0006_hy3.html) |
+| 9 | 2026-11-16 00:16 | 同济人工智能平台（API 接入） | DeepSeek-V4.1-Flash | 24,424 | 脚穿模，地面运动方向错误 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/test10_20261116-0016_deepseek-v4.1-flash.html) · [源码](test10_20261116-0016_deepseek-v4.1-flash.html) |
+| 10 | 2026-11-16 10:58 | 未记录（下载副本） | 未记录 | 无法读取 | 地面运动方向不对 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/test11_20261116-1058_unknown.html) · [源码](test11_20261116-1058_unknown.html) |
+| 11 | 2026-11-19 18:50 | 豆包桌面端 Agent | DeepSeek-V4.1-Flash（用户补充） | 未记录 | 轮子内部不完整。鹈鹕没有手动作错误，脚穿模，踏板穿模围巾断掉了 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/p01-sunset-ik-20261119.html) · [源码](p01-sunset-ik-20261119.html) |
+| 12 | 2026-11-19 18:36 | 豆包桌面端 Agent | 豆包 2.1 Pro（用户补充） | 未记录 | 鹈鹕没有手动作错误，地面运动方向不对，鹈鹕嘴巴太大，踏板穿模，膝盖动作不够顺畅 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/p02-gear-ik-20261119.html) · [源码](p02-gear-ik-20261119.html) |
+| 13 | 2026-11-19 18:32 | 豆包桌面端 Agent | 豆包 2.1 Lite（用户补充） | 未记录 | 腿和身体严重分离，鹈鹕动作错误，踏板不完整。踏板和脚穿模。没有链条 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/p03-pedal-fix-20261119.html) · [源码](p03-pedal-fix-20261119.html) |
+| 14 | 2026-11-16 00:25 | 豆包桌面端 Agent | 未记录（豆包未披露） | 未记录 | 鹈鹕动作错误，踏板和脚转动错误。轮子速度太快。 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/p04-poster-raf-20261116.html) · [源码](p04-poster-raf-20261116.html) |
+| 15 | 2026-11-19 23:18 | WorkBuddy · CLI | Kimi-K3.1-Pro | 8,435 | 出色，无明显逻辑问题 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/p15-kimi-k3.1-pro-20261119.html) · [源码](p15-kimi-k3.1-pro-20261119.html) |
+| 16 | 2026-11-19 23:17 | WorkBuddy · CLI | Space-Bunny | 19,980 | 腿穿模，链条转动方向错误，踏板连接不完整，屁股没挨着椅子 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/p16-space-bunny-20261119.html) · [源码](p16-space-bunny-20261119.html) |
+| 17 | 2026-11-26 16:00 | ChatGPT · Work | GPT-6.2 Sol（中） | 未记录 | 腿穿模，图层错误，踏板穿模 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/p17-gpt-6.2-sol-medium-20261126.html) · [源码](p17-gpt-6.2-sol-medium-20261126.html) |
+| 18 | 2026-11-26 16:08 | ChatGPT · Work | GPT-6.2 Sol（高） | 未记录 | 踏板穿模 | [▶ 看动画](https://hunhung.github.io/pelican-bike-tests/p18-gpt-6.2-sol-high-20261126.html) · [源码](p18-gpt-6.2-sol-high-20261126.html) |
 
 预览截图：[preview_20261116-0006_hy3.png](preview_20261116-0006_hy3.png)（对应第 8 条 Hy3）
 
